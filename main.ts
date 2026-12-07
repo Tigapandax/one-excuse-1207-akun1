@@ -2,7 +2,7 @@ import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "After extensive playtesting, we discovered our game is only fun if you already know the ending, so we are delaying launch to add a beginning.";
+  "After extensive playtesting, we have confirmed our game is only fun if you already know the ending, so we are delaying launch to add a beginning.";
 
 function validate(text: string): string[] {
   const errors: string[] = [];
